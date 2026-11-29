@@ -17,8 +17,23 @@ De pagina heeft bij de Lighthouse test een score van 90/100 behaald.
 
 <img width="1470" height="800" alt="Scherm­afbeelding 2026-11-29 om 01 11 55" src="https://github.com/user-attachments/assets/1706497f-780f-44e3-932b-9367b9270a89" />
 
+### Samenvatting bevindingen
 
-Schrijf een samenvatting van de testbevindingen, en link naar je Wiki voor de volledige documentatie.
+- Lighthouse-score van 90/100.
+- Bij sommige afbeeldingen ontbreken alt-attributen.
+- Sommige teksten hebben onvoldoende kleurcontrast.
+- Onjuist gebruik van ARIA-rollen bij carrousels.
+- Toetsenbordnavigatie werkt goed, maar er is geen zichtbare skip-link gevonden.
+- Kunstwerken worden beperkt beschreven door de screenreader.
+- De headingstructuur is niet overal logisch.
+- Niet alle navigatieonderdelen hebben een duidelijke naam.
+
+[Hier vind je de volledige documentatie van mijn WCAG-audit.](https://github.com/rabiaarkan/wcag-audit/wiki/WCAG%E2%80%90Audit-Rijksmuseum)
+
+- [Lighthouse Accessibility Test](https://github.com/rabiaarkan/wcag-audit/wiki/WCAG%E2%80%90Audit-Rijksmuseum#lighthouse-accessibility-test)
+- [Keyboard navigatie test](https://github.com/rabiaarkan/wcag-audit/wiki/WCAG%E2%80%90Audit-Rijksmuseum#keyboard-navigatie-test)
+- [Screenreader test](https://github.com/rabiaarkan/wcag-audit/wiki/WCAG%E2%80%90Audit-Rijksmuseum#screenreader-test)
+- [Headings en landmarks](https://github.com/rabiaarkan/wcag-audit/wiki/WCAG%E2%80%90Audit-Rijksmuseum#headings-en-landmarks)
 
 ## Licentie
 
